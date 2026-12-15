@@ -41,8 +41,9 @@ def operation(a,b):
     print("Addition:", a + b)
     print("Subtraction:", a - b)
     print("Multiplication:", a * b)
-    print("Division:", a / b)
-    print("Modulus:", a % b)
+    if b != 0:
+        print("Division:", a / b)
+        print("Modulus:", a % b)
 operation(a,b)
 
 #7: area, perimeter of rectangle
@@ -68,8 +69,8 @@ else:
     print(ch, "is not available in the list.")
 
 #10:perform bitwise:
-a = 10
-b = 4
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
 print("Bitwise AND:", a & b)
 print("Bitwise OR:", a | b)
 print("Bitwise XOR:", a ^ b)
@@ -180,7 +181,7 @@ def calculator():
 calculator()
 
 #18: for loop:
-print (i for i in range(1,101))
+print (*(i for i in range(1,101)))
 
 #19: while loop:
 val =100
@@ -238,5 +239,5 @@ def manage_variables():
   g_var = "Modified g"
 
 manage_variables()
-print("\nOutside function (after):")
+print("Outside function (after):")
 print("Global variable:", g_var)
